@@ -5,9 +5,9 @@ In this project we will use 1 Arduino, 1 LM35 (temperature 5) and 2 SX1278 CHIP 
 <p><h6> Arduino Uno </h6> 
 <h6> Chip LoRa SX1278 </h6> 
 <h6> LM35 </h6></p>
-<a href="https://imgur.com/QZ4d7Wp"><img src="https://i.imgur.com/QZ4d7Wp.png"  align="middle" height = "300" width = "400"/></a> 
+<a href="https://imgur.com/QZ4d7Wp"><img src="https://i.imgur.com/QZ4d7Wp.png"  align="middle" height = "400" width = "600"/></a> 
 
-<a href="https://imgur.com/W4ITLas"><img src="https://i.imgur.com/W4ITLas.png" align="middle" height = "300" width = "400"/></a>
+<a href="https://imgur.com/W4ITLas"><img src="https://i.imgur.com/W4ITLas.png" align="middle" height = "400" width = "600"/></a>
 
 <a href="https://imgur.com/JYgqf9r"><img src="https://i.imgur.com/JYgqf9r.png" align="center"/></a>
 
