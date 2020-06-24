@@ -16,9 +16,13 @@
       </div>
 </div>
 
+<p><h3>Connections:</h3></p>
+
 <div>
       <p><a href="https://imgur.com/QZ4d7Wp"><img src="https://i.imgur.com/QZ4d7Wp.png"  align="middle" height = "400" width = "600"/></a> </p>
 </div>
+
+<p><h3>schematic</h3></p>
 <div>
       <p><a href="https://imgur.com/W4ITLas"><img src="https://i.imgur.com/W4ITLas.png" align="middle" height = "400" width = "600"/></a> </p>
 </div>
