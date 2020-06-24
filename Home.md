@@ -1,6 +1,21 @@
 ### Welcome to the Lora-SX1278-Arduino-LM35 wiki!
 In this project we will use 1 Arduino, 1 LM35 (temperature 5) and 2 SX1278 CHIP with both antennas.
+<style>
+    {
+        box-sizing: border-box;
+    }
+    /* Set additional styling options for the columns*/
+    .column {
+    float: left;
+    width: 33%;
+    }
 
+    .row:after {
+    content: "";
+    display: table;
+    clear: both;
+    }
+    </style>
 <div class="row">
       <div class="column">
           <p style="text-align:center"> <a href="https://imgur.com/WuPp0P8"><img src="https://i.imgur.com/WuPp0P8.jpg"  height = "200" width = "200"/></a><br>
