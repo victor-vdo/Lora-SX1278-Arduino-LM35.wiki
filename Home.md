@@ -1,5 +1,5 @@
 ### Welcome to the Lora-SX1278-Arduino-LM35 wiki!
-In this project we will use 1 Arduino, 1 LM35 (temperature 5) and 2 SX1278 CHIP with both antennas.
+<p><h3>Components:</h3></p>
 
 <div class="row">
       <div class="column">
@@ -8,7 +8,7 @@ In this project we will use 1 Arduino, 1 LM35 (temperature 5) and 2 SX1278 CHIP 
       </div>
       <div class="column">
           <p><a href="https://imgur.com/PV8fmj6"><img src="https://i.imgur.com/PV8fmj6.jpg"  height = "200" width = "200"/></a><br>
-          <h6><b>Chip LoRa SX1278</b></h6><br></p>
+          <h6><b>SX1278 CHIP LORA with both antennas</b></h6><br></p>
       </div>
       <div class="column">
           <p><a href="https://imgur.com/FS1wHs9"><img src="https://i.imgur.com/FS1wHs9.jpg"  height = "200" width = "200"/></a><br>
