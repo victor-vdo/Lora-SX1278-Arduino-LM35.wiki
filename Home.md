@@ -4,15 +4,15 @@
 <div class="row">
       <div class="column">
           <p style="text-align:center"> <a href="https://imgur.com/WuPp0P8"><img src="https://i.imgur.com/WuPp0P8.jpg"  height = "200" width = "200"/></a><br>
-          <h6><b>Arduino Uno</b></h6></p><br>
+          <h5><b>Arduino Uno</b></h5></p><br>
       </div>
       <div class="column">
           <p><a href="https://imgur.com/PV8fmj6"><img src="https://i.imgur.com/PV8fmj6.jpg"  height = "200" width = "200"/></a><br>
-          <h6><b>SX1278 CHIP LORA with both antennas</b></h6><br></p>
+          <h5><b>SX1278 CHIP LORA with both antennas</b></h5><br></p>
       </div>
       <div class="column">
           <p><a href="https://imgur.com/FS1wHs9"><img src="https://i.imgur.com/FS1wHs9.jpg"  height = "200" width = "200"/></a><br>
-          <h6><b>LM35</b></h6><br></p>
+          <h5><b>LM35</b></h5><br></p>
       </div>
 </div>
 
