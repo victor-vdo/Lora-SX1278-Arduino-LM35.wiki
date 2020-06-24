@@ -3,7 +3,7 @@ In this project we will use 1 Arduino, 1 LM35 (temperature 5) and 2 SX1278 CHIP 
 
 <div class="row">
       <div class="column">
-          <center><p> <a href="https://imgur.com/WuPp0P8"><img src="https://i.imgur.com/WuPp0P8.jpg"  height = "100" width = "100"/></a> </p>
+          <p style="text-align:center"> <a href="https://imgur.com/WuPp0P8"><img src="https://i.imgur.com/WuPp0P8.jpg"  height = "100" width = "100"/></a> </p>
           <p><h6> Arduino Uno </h6> </p></center>
       </div>
       <div class="column">
