@@ -17,11 +17,11 @@ In this project we will use 1 Arduino, 1 LM35 (temperature 5) and 2 SX1278 CHIP 
 </div>
 
 <div>
-      <a href="https://imgur.com/QZ4d7Wp"><img src="https://i.imgur.com/QZ4d7Wp.png"  align="middle" height = "400" width = "600"/></a> 
+      <p><a href="https://imgur.com/QZ4d7Wp"><img src="https://i.imgur.com/QZ4d7Wp.png"  align="middle" height = "400" width = "600"/></a> </p>
 </div>
 <div>
-      <a href="https://imgur.com/W4ITLas"><img src="https://i.imgur.com/W4ITLas.png" align="middle" height = "400" width = "600"/></a>
+      <p><a href="https://imgur.com/W4ITLas"><img src="https://i.imgur.com/W4ITLas.png" align="middle" height = "400" width = "600"/></a> </p>
 </div>
 <div>
-      <a href="https://imgur.com/JYgqf9r"><img src="https://i.imgur.com/JYgqf9r.png" align="center"/></a>
+      <p><a href="https://imgur.com/JYgqf9r"><img src="https://i.imgur.com/JYgqf9r.png" align="center"/></a> </p>
 </div>
